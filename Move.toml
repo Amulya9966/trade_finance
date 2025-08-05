@@ -1,0 +1,16 @@
+[package]
+name = "trade_finance"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule ="0x81c97dc29ae9681064c154c8e7f4b7ed7a728d4e7da0553636d0998745cf61ea"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "devnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
